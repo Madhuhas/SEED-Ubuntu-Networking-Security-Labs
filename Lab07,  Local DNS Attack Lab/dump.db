@@ -1,0 +1,561 @@
+;
+; Start view _default
+;
+;
+; Cache dump of view '_default' (cache _default)
+;
+; using a 604800 second stale ttl
+$DATE 20250410072533
+; authanswer
+.			1122868	IN NS	a.root-servers.net.
+			1122868	IN NS	b.root-servers.net.
+			1122868	IN NS	c.root-servers.net.
+			1122868	IN NS	d.root-servers.net.
+			1122868	IN NS	e.root-servers.net.
+			1122868	IN NS	f.root-servers.net.
+			1122868	IN NS	g.root-servers.net.
+			1122868	IN NS	h.root-servers.net.
+			1122868	IN NS	i.root-servers.net.
+			1122868	IN NS	j.root-servers.net.
+			1122868	IN NS	k.root-servers.net.
+			1122868	IN NS	l.root-servers.net.
+			1122868	IN NS	m.root-servers.net.
+; authanswer
+			1122868	RRSIG	NS 8 0 518400 (
+					20250430050000 20250417040000 53148 .
+					mRLglR1BL9rA0amZUdzISn1deRDfTw1WaQH5
+					pzI2+v5Qjs2A40rTWbu3UzafcguDkLvhZAyQ
+					t7BQFP3sYiI8w8PC5mUX6WL75gRhjpad1U1+
+					IGj//wS9OgBIf4YkdqWPZupIYnZikYyIvxxh
+					eYgN9UAELzvKuhcSLjbyn8mxEq41fRqhDLiq
+					Z9if7M15EFLZ2y9f3kpaO1e94XNw06zlG3Fc
+					nzTE+SFPYB2OqFLitr62pOfOG34Ec17x+Vka
+					twFi1rJHsB6fizgm5Lyakwq8V2FS3xRRatl+
+					LyfLVvxJBdgslrJSMLMuquspchVG0+mBFTaB
+					2jlmBMrUoa540wVVWg== )
+; glue
+com.			777268	NS	a.gtld-servers.net.
+			777268	NS	b.gtld-servers.net.
+			777268	NS	c.gtld-servers.net.
+			777268	NS	d.gtld-servers.net.
+			777268	NS	e.gtld-servers.net.
+			777268	NS	f.gtld-servers.net.
+			777268	NS	g.gtld-servers.net.
+			777268	NS	h.gtld-servers.net.
+			777268	NS	i.gtld-servers.net.
+			777268	NS	j.gtld-servers.net.
+			777268	NS	k.gtld-servers.net.
+			777268	NS	l.gtld-servers.net.
+			777268	NS	m.gtld-servers.net.
+; additional
+			690868	DS	19718 13 2 (
+					8ACBB0CD28F41250A80A491389424D341522
+					D946B0DA0C0291F2D3D771D7805A )
+; additional
+			690868	RRSIG	DS 8 1 86400 (
+					20250430050000 20250417040000 53148 .
+					csAMSumYdx0AfRC2nWDbH9xfBtKxE+vgKIh5
+					cH4/QmI0N0LOGbxG5dxr1TEsghfWnHDtIOK0
+					pFb7V+beXOaDRfk0YBB2VEOWdutOdTrnPU/k
+					TaX8BnF8gfXn2tGe4r5XJtYLnz8Ec/Yi7Azr
+					m2Ch6XBJHoNkYkk9jcj8QmhT1AmiDW5mDz9m
+					7O9OmIM4r0cUnPaEeTDD5LU3UmpuffOaGwjB
+					SP/2rX5/7iiFeiC3ORhFHl6kdziEnn4pBsqS
+					CPQR7/+z5wrgsnEFHOrec5vfHSy5ArVhtIHj
+					Wr54nmfNY45a0disG6rbaPXBwXHexAwSaDD6
+					aHerfE2wFDg+4ZA8VQ== )
+; answer
+ns.attacker32.com.	615401	\-AAAA	;-$NXRRSET
+; attacker32.com. SOA ns.attacker32.com. admin.attacker32.com. 2008111001 28800 7200 2419200 86400
+; authanswer
+			863801	A	10.9.0.153
+; authauthority
+example.com.		777269	NS	ns.attacker32.com.
+; additional
+			690869	DS	370 13 2 (
+					BE74359954660069D5C63D200C39F5603827
+					D7DD02B56F120EE9F3A86764247C )
+; additional
+			690869	RRSIG	DS 13 2 86400 (
+					20250424011950 20250417000950 40097 com.
+					MA0CTBw1qMyH+z8zjRKJf8kuFvogGzyXXEzL
+					WUBG3IY/OrlS7qPeeSs3ijYvDoVf3a/CGNxW
+					VNWnXWA7knhkjg== )
+; authanswer
+mail.example.com.	863801	A	1.2.3.6
+; authanswer
+www.example.com.	604769	A	10.9.0.153
+; glue
+a0.org.afilias-nst.info. 777270	A	199.19.56.1
+; glue
+			777270	AAAA	2001:500:e::1
+; glue
+a2.org.afilias-nst.info. 777270	A	199.249.112.1
+; glue
+			777270	AAAA	2001:500:40::1
+; glue
+c0.org.afilias-nst.info. 777270	A	199.19.53.1
+; glue
+			777270	AAAA	2001:500:b::1
+; glue
+net.			777269	NS	a.gtld-servers.net.
+			777269	NS	b.gtld-servers.net.
+			777269	NS	c.gtld-servers.net.
+			777269	NS	d.gtld-servers.net.
+			777269	NS	e.gtld-servers.net.
+			777269	NS	f.gtld-servers.net.
+			777269	NS	g.gtld-servers.net.
+			777269	NS	h.gtld-servers.net.
+			777269	NS	i.gtld-servers.net.
+			777269	NS	j.gtld-servers.net.
+			777269	NS	k.gtld-servers.net.
+			777269	NS	l.gtld-servers.net.
+			777269	NS	m.gtld-servers.net.
+; additional
+			690869	DS	37331 13 2 (
+					2F0BEC2D6F79DFBD1D08FD21A3AF92D0E39A
+					4B9EF1E3F4111FFF282490DA453B )
+; additional
+			690869	RRSIG	DS 8 1 86400 (
+					20250430050000 20250417040000 53148 .
+					CAadiVb9KaOYuGN/yZwT0gbgedksPd6p5BJ7
+					qMt5DUWdyQGha3Xoe8SdTkzVpJnSdweDeOr+
+					SqiOs7YBDDGigAuEPgrdgRnDHjLKF2iOFRbS
+					luRfKq/beiRb24km+7rEPJAf7p7qhEcTDGi3
+					+5Dvv+MgVc9TkUKOXUGJ4OCcCsyJT3LWdUFw
+					wOIMgLIHchCD0Iof+1VYibh5Fz7UDMVQeN31
+					sMDMQwMn2LV4S3TDHtCWVff483xDuQEO+eUl
+					whDju/JQcGzoPbutrj7lxWyKQzqJmyDGScQw
+					UZgeFUvnOPDHzKMk6Sp9o8eB3AApdOhKN7Pk
+					eRfi6keBy2kfnV0K5Q== )
+; glue
+a.gtld-servers.net.	777268	A	192.5.6.30
+; glue
+			777268	AAAA	2001:503:a83e::2:30
+; glue
+b.gtld-servers.net.	777268	A	192.33.14.30
+; glue
+			777268	AAAA	2001:503:231d::2:30
+; glue
+c.gtld-servers.net.	777268	A	192.26.92.30
+; glue
+			777268	AAAA	2001:503:83eb::30
+; glue
+d.gtld-servers.net.	777268	A	192.31.80.30
+; glue
+			777268	AAAA	2001:500:856e::30
+; glue
+e.gtld-servers.net.	777268	A	192.12.94.30
+; glue
+			777268	AAAA	2001:502:1ca1::30
+; glue
+f.gtld-servers.net.	777268	A	192.35.51.30
+; glue
+			777268	AAAA	2001:503:d414::30
+; glue
+g.gtld-servers.net.	777268	A	192.42.93.30
+; glue
+			777268	AAAA	2001:503:eea3::30
+; glue
+h.gtld-servers.net.	777268	A	192.54.112.30
+; glue
+			777268	AAAA	2001:502:8cc::30
+; glue
+i.gtld-servers.net.	777268	A	192.43.172.30
+; glue
+			777268	AAAA	2001:503:39c1::30
+; glue
+j.gtld-servers.net.	777268	A	192.48.79.30
+; glue
+			777268	AAAA	2001:502:7094::30
+; glue
+k.gtld-servers.net.	777268	A	192.52.178.30
+; glue
+			777268	AAAA	2001:503:d2d::30
+; glue
+l.gtld-servers.net.	777268	A	192.41.162.30
+; glue
+			777268	AAAA	2001:500:d937::30
+; glue
+m.gtld-servers.net.	777268	A	192.55.83.30
+; glue
+			777268	AAAA	2001:501:b1f9::30
+; authauthority
+iana-servers.net.	606269	NS	a.iana-servers.net.
+			606269	NS	b.iana-servers.net.
+			606269	NS	c.iana-servers.net.
+			606269	NS	ns.icann.org.
+; authauthority
+			606269	RRSIG	NS 8 2 1800 (
+					20250424024914 20250403045044 58000 iana-servers.net.
+					jPrvY29tIqCczmz2wvR+RKbkq5facE2TOOFt
+					OO7x99026gr0vq0ek7fBx8B9vYDusyxMiid5
+					nX8L0zKo71EBIs0MLmYcOVF+kwlsrqN/wGBy
+					qU8ziLbaY9n9EXDZwF6UepCxfGW5HHseKvBl
+					d6VQV4IUExc/kfJCF8A03Eqjd6s= )
+; additional
+			690869	DS	7474 8 2 (
+					893CC96419BA2F255A8C9BE913753AD2CA72
+					65C67B9D1BAF3CD18AEC4CBFEA9C )
+; additional
+			690869	RRSIG	DS 13 2 86400 (
+					20250424025227 20250417014227 45412 net.
+					IIy5Q1GvUmZ+a96iGCzWUSr9eUYyfvSMOHaU
+					ZORWwZ8JoF3VYViX2FDU+s2yd3IS3h6py643
+					EKzMmsP2rh+Iuw== )
+; authanswer
+a.iana-servers.net.	606269	A	199.43.135.53
+; authanswer
+			606269	RRSIG	A 8 3 1800 (
+					20250425225326 20250404165044 58000 iana-servers.net.
+					cNjodEBfi+jITe4Duw1WEjz0uwkSwMDI3jPX
+					LF+QJHq/qbCT2KVehi0w+v888fT2dzF3w4mG
+					V/6/yFG8MZijljn6CvbOWrFl1HEgfvTvLpxh
+					4YCwGyL9AQx+ccrbkyKolDwQI84GqQQ47u7j
+					RpwnFVR9tT48mRZsmnSh2IdZLwQ= )
+; authanswer
+			606269	AAAA	2001:500:8f::53
+; authanswer
+			606269	RRSIG	AAAA 8 3 1800 (
+					20250426081556 20250405105044 58000 iana-servers.net.
+					pkbc/HSsATVZJd9V7edd6ontlinmI7yzP2Rc
+					0eK1HmGK5k/Pi5tARF585zAdwmXi2wlfWxzA
+					Ty0U3YuGAZSwSjMBHpg8gIG3asuPbRQQAOM9
+					Hp7L6E5iXeHE1on79UV63TUk0rP9NAIbDprJ
+					UKoC7EiwkfA+M0kNhF8aznsiqto= )
+; authanswer
+b.iana-servers.net.	606269	A	199.43.133.53
+; authanswer
+			606269	RRSIG	A 8 3 1800 (
+					20250424091952 20250403125044 58000 iana-servers.net.
+					RdQ2kca/5sjBj2F/y6+GLaNyg8/eqmpJU8mw
+					zhpE9WuVFirB9zG4go49d0JWvipfpyp5npNr
+					F9Ir6LtfKqzF8QkZ2HRfXgaGhkeWPCh6A1gd
+					GAIkisuGwxRDbhuLEl023u6Y1dtjITcZl6b/
+					Nbw7qr18axVWZ/EvSw80yyaKyTY= )
+; authanswer
+			606269	AAAA	2001:500:8d::53
+; authanswer
+			606269	RRSIG	AAAA 8 3 1800 (
+					20250425180155 20250405005044 58000 iana-servers.net.
+					P6CZc2gJfZVDeyH/YXvOx2OGVSDlvuJI6EhO
+					kXePNxF6ahAaxB9hzR0qCOPhBMdTvfC3v7XY
+					6m/AO4PkPGayo8zLWFUNNKHMo1DuHzXC5ehw
+					KcHJrirbm/jUEcspUhmVLaCzho++ZKi3StEp
+					cFGZsPtBG9joCWQ14TjcQjkIruw= )
+; glue
+c.iana-servers.net.	777269	A	199.43.134.53
+; glue
+			777269	AAAA	2001:500:8e::53
+; glue
+icann-servers.net.	777270	NS	a.icann-servers.net.
+			777270	NS	b.icann-servers.net.
+			777270	NS	c.icann-servers.net.
+			777270	NS	ns.icann.org.
+; additional
+			690870	DS	44921 13 2 (
+					DC554C1F5D2A0668698CCF58C88125B1C926
+					D5E3CB9FEF97A7F3A07838EA1CFF )
+; additional
+			690870	RRSIG	DS 13 2 86400 (
+					20250422025729 20250415014729 10024 net.
+					FzbYPADeR0/qLBWgFm3+UDL+a7/BtEYRjGrK
+					8wvTo6h12GEkSzWf4anzAJhR3tX90mY4Bbxv
+					wggMtsIsGZm5lA== )
+; authanswer
+a.icann-servers.net.	633270	A	199.43.135.53
+; authanswer
+			633270	RRSIG	A 13 3 28800 (
+					20250426100331 20250405065044 17760 icann-servers.net.
+					eV0i1Xz3M/bSbnhtgLkv9aPF2QOeLfcjghIq
+					gLmU9r8qAJ8CJqTUZDfvrIUoLtZyRihcoaen
+					jJ3cmbJ7DYVeTQ== )
+; authanswer
+			633270	AAAA	2001:500:8f::53
+; authanswer
+			633270	RRSIG	AAAA 13 3 28800 (
+					20250425061114 20250404105044 17760 icann-servers.net.
+					GMVFAiuA+67xfenge7I2fdFie5XTYr5iDrTD
+					2bqATuDsxSO85W1CM3oSinTeRkGkT7rP7joy
+					VYvN1gE8fNtRbw== )
+; authanswer
+b.icann-servers.net.	633270	A	199.43.133.53
+; authanswer
+			633270	RRSIG	A 13 3 28800 (
+					20250426015048 20250404145044 17760 icann-servers.net.
+					DX7s7Rrkux6Esqc8Xgjgms+nTnD+g+90gE9P
+					M/bRmtVHpiXqzrw636EFh6Xci5oN+U279wpA
+					szffSiwz2k16Rw== )
+; authanswer
+			633270	AAAA	2001:500:8d::53
+; authanswer
+			633270	RRSIG	AAAA 13 3 28800 (
+					20250426211532 20250405085044 17760 icann-servers.net.
+					H0CVQJ6ACLh52jW91AETzdc5+GIX/N2mBEYK
+					SjJ76XRTT157e8V7ygvh3jIvY+C66o4x3VNO
+					uZMBdMQaeAPd0A== )
+; authanswer
+c.icann-servers.net.	633270	A	199.43.134.53
+; authanswer
+			633270	RRSIG	A 13 3 28800 (
+					20250426015808 20250405105044 17760 icann-servers.net.
+					O1l1fh8efw7r8KyKsv5IaE57VnHs6BaBm2KE
+					ORCsW2TZx8c1WI+XuedtnGLdCbB0/M9k6Qam
+					oEUgo0D7ffWzrw== )
+; authanswer
+			633270	AAAA	2001:500:8e::53
+; authanswer
+			633270	RRSIG	AAAA 13 3 28800 (
+					20250426123356 20250405165044 17760 icann-servers.net.
+					dl8cRAwOiS3+gEt7oFRWZUz/bHJ/jab30Q2P
+					kADZ/lEPrHPdmdV+uKbrAswhrYfmtGLjtTbH
+					EMspvGJpgBFPfg== )
+; glue
+a.root-servers.net.	1122868	A	198.41.0.4
+; glue
+			1122868	AAAA	2001:503:ba3e::2:30
+; glue
+b.root-servers.net.	1122868	A	170.247.170.2
+; glue
+			1122868	AAAA	2801:1b8:10::b
+; glue
+c.root-servers.net.	1122868	A	192.33.4.12
+; glue
+			1122868	AAAA	2001:500:2::c
+; glue
+d.root-servers.net.	1122868	A	199.7.91.13
+; glue
+			1122868	AAAA	2001:500:2d::d
+; glue
+e.root-servers.net.	1122868	A	192.203.230.10
+; glue
+			1122868	AAAA	2001:500:a8::e
+; glue
+f.root-servers.net.	1122868	A	192.5.5.241
+; glue
+			1122868	AAAA	2001:500:2f::f
+; glue
+g.root-servers.net.	1122868	A	192.112.36.4
+; glue
+			1122868	AAAA	2001:500:12::d0d
+; glue
+h.root-servers.net.	1122868	A	198.97.190.53
+; glue
+			1122868	AAAA	2001:500:1::53
+; glue
+i.root-servers.net.	1122868	A	192.36.148.17
+; glue
+			1122868	AAAA	2001:7fe::53
+; glue
+j.root-servers.net.	1122868	A	192.58.128.30
+; glue
+			1122868	AAAA	2001:503:c27::2:30
+; glue
+k.root-servers.net.	1122868	A	193.0.14.129
+; glue
+			1122868	AAAA	2001:7fd::1
+; glue
+l.root-servers.net.	1122868	A	199.7.83.42
+; glue
+			1122868	AAAA	2001:500:9f::42
+; glue
+m.root-servers.net.	1122868	A	202.12.27.33
+; glue
+			1122868	AAAA	2001:dc3::35
+; glue
+org.			777270	NS	a0.org.afilias-nst.info.
+			777270	NS	a2.org.afilias-nst.info.
+			777270	NS	b0.org.afilias-nst.org.
+			777270	NS	b2.org.afilias-nst.org.
+			777270	NS	c0.org.afilias-nst.info.
+			777270	NS	d0.org.afilias-nst.org.
+; additional
+			690870	DS	26974 8 2 (
+					4FEDE294C53F438A158C41D39489CD78A86B
+					EB0D8A0AEAFF14745C0D16E1DE32 )
+; additional
+			690870	RRSIG	DS 8 1 86400 (
+					20250430050000 20250417040000 53148 .
+					hQyrS2KRKAD7LEh4eV4rK6t/fqmdlLCF3UdH
+					cNT1v1eyQcxQCxjDKfUw0Qi6QmF+VE4sg7uz
+					xPWD/nAH0d3AZPEL4PPJSobK/TRz5+GpNVkM
+					p9qCja8oiqc3KCwfwWkFU8VNc+QkahL/1m39
+					98EB9K0JPQi/z5LIVWhG5h/RGXoqAc8JVhZN
+					H6I8POOP/lmr5ZAliMX80HuosHYmHvJ86aWU
+					37mNR0OL7qH6Bmc/PsNWtoDewiZMhph4hjiv
+					rZI7ycPfs+1t2Wkv2vOnTvL/slcO6c48UOXC
+					k+xYuT8xiefatVw2Y5GTfVUbKGn8sxarGEfd
+					7D5bZJMA5sCJySBt4g== )
+; glue
+b0.org.afilias-nst.org.	777270	A	199.19.54.1
+; glue
+			777270	AAAA	2001:500:c::1
+; glue
+b2.org.afilias-nst.org.	777270	A	199.249.120.1
+; glue
+			777270	AAAA	2001:500:48::1
+; glue
+d0.org.afilias-nst.org.	777270	A	199.19.57.1
+; glue
+			777270	AAAA	2001:500:f::1
+; authauthority
+icann.org.		608070	NS	a.icann-servers.net.
+			608070	NS	b.icann-servers.net.
+			608070	NS	c.icann-servers.net.
+			608070	NS	ns.icann.org.
+; authauthority
+			690870	RRSIG	NS 13 2 86400 (
+					20250428074148 20250406210725 13732 icann.org.
+					GolVakERCtvUQRn6f62lIT9QrjO+SgtXMvNX
+					+5r8A7PvhDeLmGOdzgviinIjceX5vw1rA6GW
+					jRr8GsGHMHPBCA== )
+; additional
+			608070	DS	20149 13 2 (
+					CF066BCEADB799A27B62E3E82DC2E4DA314C
+					1807DB98F13D82F0043B1418CF4E )
+; additional
+			608070	RRSIG	DS 8 2 3600 (
+					20250430152736 20250409142736 48111 org.
+					PAFLKc/KudvpCoUwZLaIo3HG9UyFYprmxbgf
+					0RCvH7nw2Sap0khUB0+y6VVSauGKBrCpOJSo
+					gJooxuq9i3RkR72DtVPbU07RrB2Zw9ik6qMK
+					dFdxsP+Upp1D3Bx/TEwvkWsPIhBb8gMhJZnS
+					NeB+vC8DcniKCVGLmkxucmqwpfc= )
+; authanswer
+ns.icann.org.		608070	A	199.4.138.53
+; authanswer
+			608070	RRSIG	A 13 3 3600 (
+					20250427081818 20250405230723 13732 icann.org.
+					eyzALYMa4vVt6PwCZMNhLaClMXMx8vRaZbnT
+					uKqbih80oPhLmXwbfJvis3kyzWSBAU4kFJm1
+					7zXL4TLMrgOqjw== )
+; authanswer
+			608070	AAAA	2001:500:89::53
+; authanswer
+			608070	RRSIG	AAAA 13 3 3600 (
+					20250427184210 20250406150724 13732 icann.org.
+					4q8moHB0qKd7AxQQKM5cu1skO3RF5ux2eq6q
+					KNMh8FRzfMUZFPEGcu6GQLwfqNBQEAPG8kG5
+					8ICFP7W9rq1b8w== )
+;
+; Address database dump
+;
+; [edns success/4096 timeout/1432 timeout/1232 timeout/512 timeout]
+; [plain success/timeout]
+;
+; a.icann-servers.net [v4 TTL 1470] [v6 TTL 1470] [v4 success] [v6 success]
+;	199.43.135.53 [srtt 88586] [flags 00004000] [edns 2/0/0/0/0] [plain 0/0] [udpsize 512] [ttl 1469]
+;	2001:500:8f::53 [srtt 138058] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1469]
+; b.iana-servers.net [v4 TTL 1469] [v4 success] [v6 unexpected]
+;	199.43.133.53 [srtt 93009] [flags 00004008] [edns 3/0/0/0/0] [plain 0/0] [udpsize 512] [ttl 1469]
+; b.icann-servers.net [v4 TTL 1470] [v6 TTL 1470] [v4 success] [v6 success]
+;	199.43.133.53 [srtt 93009] [flags 00004008] [edns 3/0/0/0/0] [plain 0/0] [udpsize 512] [ttl 1469]
+;	2001:500:8d::53 [srtt 148916] [flags 00000000] [edns 0/2/2/2/2] [plain 0/0] [ttl 1469]
+; ns.icann.org [v4 TTL 1470] [v4 success] [v6 unexpected]
+;	199.4.138.53 [srtt 90789] [flags 00004000] [edns 2/0/0/0/0] [plain 0/0] [udpsize 512] [ttl 1470]
+; ns.attacker32.com [v4 TTL 1601] [v6 TTL 10601] [v4 success] [v6 nxrrset]
+;	10.9.0.153 [srtt 57607] [flags 00004000] [edns 1/0/0/0/0] [plain 0/0] [udpsize 512] [cookie=a3753c109458d26d010000006800ac267aa7297fd950e026] [ttl 1601]
+; c.icann-servers.net [v4 TTL 1470] [v6 TTL 1470] [v4 success] [v6 success]
+;	199.43.134.53 [srtt 243527] [flags 00004000] [edns 6/0/0/0/0] [plain 0/0] [udpsize 512] [ttl 1469]
+;	2001:500:8e::53 [srtt 109859] [flags 00000000] [edns 0/2/2/2/2] [plain 0/0] [ttl 1469]
+;
+; Unassociated entries
+;
+;	192.5.6.30 [srtt 20] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1469]
+;	2001:500:2d::d [srtt 161478] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1468]
+;	198.41.0.4 [srtt 140731] [flags 00004000] [edns 1/0/0/0/0] [plain 0/0] [udpsize 512] [ttl 1468]
+;	199.19.54.1 [srtt 16] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1470]
+;	199.19.57.1 [srtt 27] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1470]
+;	199.249.112.1 [srtt 15] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1470]
+;	170.247.170.2 [srtt 16] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1469]
+;	2001:500:f::1 [srtt 158070] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1470]
+;	2001:500:2f::f [srtt 226940] [flags 00000000] [edns 0/2/2/2/2] [plain 0/0] [ttl 1468]
+;	2001:503:39c1::30 [srtt 65503] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1468]
+;	2001:dc3::35 [srtt 224507] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1468]
+;	192.55.83.30 [srtt 24] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1469]
+;	2001:7fe::53 [srtt 75126] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1468]
+;	2001:500:c::1 [srtt 149477] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1470]
+;	193.0.14.129 [srtt 19] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1468]
+;	192.36.148.17 [srtt 9] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1468]
+;	2001:503:231d::2:30 [srtt 171380] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1468]
+;	192.26.92.30 [srtt 15] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1469]
+;	2001:500:200::b [srtt 167122] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1468]
+;	2001:500:9f::42 [srtt 150006] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1468]
+;	192.54.112.30 [srtt 22] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1469]
+;	2001:500:12::d0d [srtt 94731] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1468]
+;	2001:500:d937::30 [srtt 249173] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1468]
+;	199.249.120.1 [srtt 56310] [flags 00004000] [edns 1/0/0/0/0] [plain 0/0] [udpsize 512] [ttl 1470]
+;	199.7.91.13 [srtt 203263] [flags 00004000] [edns 2/0/0/0/0] [plain 0/0] [udpsize 512] [ttl 1468]
+;	2001:500:2::c [srtt 111642] [flags 00000000] [edns 0/2/2/2/2] [plain 0/0] [ttl 1468]
+;	2001:502:7094::30 [srtt 133373] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1468]
+;	192.12.94.30 [srtt 176121] [flags 00004000] [edns 6/0/0/0/0] [plain 0/0] [udpsize 512] [ttl 1469]
+;	2001:503:d2d::30 [srtt 142938] [flags 00000000] [edns 0/3/3/3/3] [plain 0/0] [ttl 1468]
+;	2001:7fd::1 [srtt 100567] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1468]
+;	2001:501:b1f9::30 [srtt 181590] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1468]
+;	199.19.56.1 [srtt 82800] [flags 00004000] [edns 1/0/0/0/0] [plain 0/0] [udpsize 512] [ttl 1470]
+;	2001:503:c27::2:30 [srtt 166678] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1468]
+;	2001:500:89::53 [srtt 80811] [flags 00000000] [edns 0/2/2/2/2] [plain 0/0] [ttl 1470]
+;	192.112.36.4 [srtt 142010] [flags 00004000] [edns 1/0/0/0/0] [plain 0/0] [udpsize 512] [cookie=b024777ab2cb3d1f010000006800aba18ad53348d6ab0cf6] [ttl 1468]
+;	2001:502:8cc::30 [srtt 118123] [flags 00000000] [edns 0/3/3/3/3] [plain 0/0] [ttl 1468]
+;	2001:500:1::53 [srtt 84372] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1468]
+;	192.31.80.30 [srtt 28] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1469]
+;	2001:500:e::1 [srtt 157262] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1470]
+;	2001:503:d414::30 [srtt 251311] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1468]
+;	192.5.5.241 [srtt 12] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1468]
+;	2001:500:40::1 [srtt 253394] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1470]
+;	202.12.27.33 [srtt 21] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1468]
+;	192.58.128.30 [srtt 287537] [flags 00004000] [edns 4/0/0/0/0] [plain 0/0] [udpsize 512] [ttl 1468]
+;	2001:500:b::1 [srtt 102898] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1470]
+;	2001:502:1ca1::30 [srtt 116851] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1468]
+;	192.52.178.30 [srtt 11] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1469]
+;	2001:503:eea3::30 [srtt 104116] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1468]
+;	192.42.93.30 [srtt 19] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1469]
+;	2001:500:a8::e [srtt 155096] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1468]
+;	198.97.190.53 [srtt 27] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1468]
+;	192.33.14.30 [srtt 51318] [flags 00004000] [edns 1/0/0/0/0] [plain 0/0] [udpsize 512] [ttl 1469]
+;	192.41.162.30 [srtt 130189] [flags 00004000] [edns 4/0/0/0/0] [plain 0/0] [udpsize 512] [ttl 1469]
+;	2001:500:48::1 [srtt 211216] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1470]
+;	2001:503:83eb::30 [srtt 120360] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1468]
+;	2801:1b8:10::b [srtt 154115] [flags 00000000] [edns 0/2/2/2/2] [plain 0/0] [ttl 1469]
+;	199.19.53.1 [srtt 24] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1470]
+;	192.43.172.30 [srtt 12] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1469]
+;	192.48.79.30 [srtt 28] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1469]
+;	199.9.14.201 [srtt 3] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1468]
+;	199.7.83.42 [srtt 12] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1468]
+;	2001:503:a83e::2:30 [srtt 69569] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1468]
+;	2001:503:ba3e::2:30 [srtt 163855] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1468]
+;	2001:500:856e::30 [srtt 236875] [flags 00000000] [edns 0/1/1/1/1] [plain 0/0] [ttl 1468]
+;	192.33.4.12 [srtt 23] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1468]
+;	192.35.51.30 [srtt 8] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1469]
+;	10.9.0.153 [srtt 18840] [flags 00004000] [edns 2/0/0/0/0] [plain 0/0] [udpsize 512] [cookie=a3753c109458d26d010000006800ac267aa7297fd950e026] [ttl 1601]
+;	192.203.230.10 [srtt 11] [flags 00000000] [edns 0/0/0/0/0] [plain 0/0] [ttl 1468]
+;
+; Bad cache
+;
+;
+; SERVFAIL cache
+;
+;
+; Start view _bind
+;
+;
+; Cache dump of view '_bind' (cache _bind)
+;
+; using a 604800 second stale ttl
+$DATE 20250410072533
+;
+; Address database dump
+;
+; [edns success/4096 timeout/1432 timeout/1232 timeout/512 timeout]
+; [plain success/timeout]
+;
+;
+; Unassociated entries
+;
+;
+; Bad cache
+;
+;
+; SERVFAIL cache
+;
+; Dump complete
